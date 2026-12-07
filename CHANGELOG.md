@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.8.4](https://github.com/rolehippie/firezone-gateway/compare/v2.8.3...v2.8.4) (2026-12-07)
+
+* automated readme update [skip ci] ([c0f90ae](https://github.com/rolehippie/firezone-gateway/commit/c0f90aec45ae3c39d5e582f3ca5b4330bd71f543))
+* automated release update [skip ci] ([e2f14e5](https://github.com/rolehippie/firezone-gateway/commit/e2f14e5420c30f418408434b38c6fe04a1966535))
+* automated release update [skip ci] ([f7a61e4](https://github.com/rolehippie/firezone-gateway/commit/f7a61e4848e0557c5c02c8e55d7a988bc223b90f))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#74](https://github.com/rolehippie/firezone-gateway/issues/74)) ([8a65d97](https://github.com/rolehippie/firezone-gateway/commit/8a65d97cd72e19371e6fa4dee4411948dc7883a8))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#70](https://github.com/rolehippie/firezone-gateway/issues/70)) ([84ef194](https://github.com/rolehippie/firezone-gateway/commit/84ef19478b129cd7b67f919f80c72e63233d1c09))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#71](https://github.com/rolehippie/firezone-gateway/issues/71)) ([c4b4be8](https://github.com/rolehippie/firezone-gateway/commit/c4b4be864f0f459e37cad4c2f8eb8dbab00260e7))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#72](https://github.com/rolehippie/firezone-gateway/issues/72)) ([b5489fb](https://github.com/rolehippie/firezone-gateway/commit/b5489fbb9645b0dcd49eaf7788e0c6cf4de20c9a))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#76](https://github.com/rolehippie/firezone-gateway/issues/76)) ([9343409](https://github.com/rolehippie/firezone-gateway/commit/9343409ca8ff501caeb0db213ada6ec2330bd416))
+* **mise:** update dependency prek to v0.5.12 ([#73](https://github.com/rolehippie/firezone-gateway/issues/73)) ([be801e3](https://github.com/rolehippie/firezone-gateway/commit/be801e3bfbd1e6939a0d079e98ddb4230e4fd047))
+* **mise:** update dependency prek to v0.6.0 ([#75](https://github.com/rolehippie/firezone-gateway/issues/75)) ([5f23f13](https://github.com/rolehippie/firezone-gateway/commit/5f23f1371de01f6b3c4351e1c579ab540de865c2))
+* **mise:** update dependency prek to v0.6.1 ([#78](https://github.com/rolehippie/firezone-gateway/issues/78)) ([4e1cf23](https://github.com/rolehippie/firezone-gateway/commit/4e1cf23fbebf45c2e4a1d2d3758b428576e38751))
+* **patch:** update ghcr.io/firezone/gateway docker tag to v1.6.6 ([#77](https://github.com/rolehippie/firezone-gateway/issues/77)) ([ff00c73](https://github.com/rolehippie/firezone-gateway/commit/ff00c73ce789409c9963228ab6826c522a0cfc7f))
+
 ## [2.8.3](https://github.com/rolehippie/firezone-gateway/compare/v2.8.2...v2.8.3) (2026-11-16)
 
 * automated readme update [skip ci] ([d33bd05](https://github.com/rolehippie/firezone-gateway/commit/d33bd054adadd630c5dbf7863e0933f9be51ec46))
