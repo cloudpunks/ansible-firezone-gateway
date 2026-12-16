@@ -177,7 +177,7 @@ Version of the Docker image
 #### Default value
 
 ```YAML
-firezone_gateway_version: 1.6.6
+firezone_gateway_version: 1.6.7
 ```
 
 ## Discovered Tags
