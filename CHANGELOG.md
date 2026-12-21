@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.8.5](https://github.com/rolehippie/firezone-gateway/compare/v2.8.4...v2.8.5) (2026-12-21)
+
+* automated readme update [skip ci] ([52ded1e](https://github.com/rolehippie/firezone-gateway/commit/52ded1e68a908ef1987b5e3e2e2db7796eb5ea5a))
+* automated release update [skip ci] ([68ff799](https://github.com/rolehippie/firezone-gateway/commit/68ff799beea558fd717e867ed9d5cf4ca201cceb))
+
+### Dependencies
+
+* **patch:** update ghcr.io/firezone/gateway docker tag to v1.6.7 ([#79](https://github.com/rolehippie/firezone-gateway/issues/79)) ([6871c0a](https://github.com/rolehippie/firezone-gateway/commit/6871c0ae6c24440ead88597bbde02ddc4bd6cc33))
+
 ## [2.8.4](https://github.com/rolehippie/firezone-gateway/compare/v2.8.3...v2.8.4) (2026-12-07)
 
 * automated readme update [skip ci] ([c0f90ae](https://github.com/rolehippie/firezone-gateway/commit/c0f90aec45ae3c39d5e582f3ca5b4330bd71f543))
